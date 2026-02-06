@@ -1,1 +1,0 @@
-# faroAnimulw75o
